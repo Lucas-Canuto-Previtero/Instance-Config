@@ -44,10 +44,10 @@ read resposta
 
 if [ $resposta == 's' ];
 then
-	echo -e "\nDigite o nome do novo grupo de segurança:"
+	echo -e "\nDigite o nome do novo grupo de segurança (Nome_exemplo):"
 	read NOME_NOVO_SG
 
-	echo -e "\nDigite a descrição do novo grupo de segurança:"
+	echo -e "\nDigite a descrição do novo grupo de segurança (Descricao_Exemplo):"
 	read DESC_NOVO_SG
 
 	
@@ -147,7 +147,7 @@ read SIZE_VOLUME
 echo -e "\nDigite um nome/tag para a instância:"
 read TAG_INSTANCIA
 
-if [ -z "$TAG_INSTANCIA" ]; 
+if [ -z "$TAG_INSTANCIA" ];
 then
   TAG_INSTANCIA="instancia-default"
 fi
@@ -216,6 +216,6 @@ sleep 3
 
 
 
-echo -e "\n\n \/\/\/\/\/Instância configurada. Encerrando o  programa...\/\/\/\/\/"
+echo -e "\n\n ----------Instância configurada. Encerrando o  programa...----------"
 
 exit
